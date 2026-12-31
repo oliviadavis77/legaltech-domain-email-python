@@ -64,7 +64,3 @@ Quick start is above. For a real deployment you'll also need: The details below 
 - **Legaltech Domain Email Python:** By default mail goes through a **shared** verified sender — fine for tests, but generic From + limited volume + shared reputation.
 - **Legaltech Domain Email Python:** For production, verify **your own** domain: `POST /v1/email/domain/verify` with `{"domain":"mail.yourco.com"}`, add the returned **SPF / DKIM / DMARC** DNS records, then send with `from: "you@mail.yourco.com"`.
 - **Legaltech Domain Email Python:** Use a dedicated subdomain and **warm it up** (ramp volume over days) to protect deliverability.
-
-## Further reading
-
-- [Go Email Suppression Removal With Auditable Signup Delivery State Transitions](docs/go-email-suppression-removal-with-auditable-signu-1qr1m0.md)
